@@ -21,14 +21,20 @@
         </div>
     </div>
     <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    {% unless page.mapmyvisitors_embed %}
     {% assign mmv_key = site.mapmyvisitors_key | default: "urZaTpKgk8ESz2YD-FyZkniO2IYgT4asm3CFx1-FNSE" %}
-    <img class="mapmyvisitors-pixel"
-         src="https://mapmyvisitors.com/map.png?d={{ mmv_key }}"
-         width="1"
-         height="1"
-         alt=""
-         aria-hidden="true"
-         referrerpolicy="no-referrer-when-downgrade">
-    {% endunless %}
+    <script>
+    (function () {
+        var storageKey = 'mmv_visit_counted';
+        try {
+            if (sessionStorage.getItem(storageKey)) return;
+            sessionStorage.setItem(storageKey, '1');
+        } catch (e) {}
+
+        if (document.getElementById('mapmyvisitors')) return;
+
+        var img = new Image(1, 1);
+        img.referrerPolicy = 'no-referrer-when-downgrade';
+        img.src = 'https://mapmyvisitors.com/map.png?d={{ mmv_key }}';
+    })();
+    </script>
 </footer>
