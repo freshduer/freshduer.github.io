@@ -6,8 +6,8 @@ pub:            "Working paper"
 
 pub_ab:         "GRUPDATE"
 
-abstract: >-
-  This work focuses on the online model update problem in generative recommender systems, particularly the interplay between embedding updates and KV cache updates.
+# abstract: >-
+#   This work focuses on the online model update problem in generative recommender systems, particularly the interplay between embedding updates and KV cache updates.
 
 cover:          /assets/images/publications/GRUPDATE.svg
 authors:

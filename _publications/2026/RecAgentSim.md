@@ -6,8 +6,8 @@ pub:            "Working paper"
 
 pub_ab:         "RecAgentSim"
 
-abstract: >-
-  Deploying new recommendation models and agents in production is challenging because their resource requirements and serving performance are unknown beforehand. For example, it is difficult to determine how many GPUs and CPUs are needed to serve a new GR agent, or what QPS and latency can be expected under different hardware configurations. To address this, we develop a hardware-calibrated event simulator for pre-deployment performance prediction and capacity planning.
+# abstract: >-
+#   Deploying new recommendation models and agents in production is challenging because their resource requirements and serving performance are unknown beforehand. For example, it is difficult to determine how many GPUs and CPUs are needed to serve a new GR agent, or what QPS and latency can be expected under different hardware configurations. To address this, we develop a hardware-calibrated event simulator for pre-deployment performance prediction and capacity planning.
 
 cover:          /assets/images/publications/RecAgentSim.svg
 authors:
