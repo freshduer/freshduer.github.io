@@ -1,16 +1,5 @@
 # 旅游相册：每个相册一行，可放文字记录，图片可左右切换
 albums:
-
-  - title: "Tokyo"
-    date: "2026.10"
-    lat: 35.6895
-    lng: 139.6917
-    description: ""
-    images: []
-      # - src: /assets/images/travels/aboard/Tokyo/1.jpg
-      # - src: /assets/images/travels/aboard/Tokyo/2.jpg
-      # - src: /assets/images/travels/aboard/Tokyo/3.jpg
-
   - title: "Kyoto"
     date: "2027.12"
     lat: 35.0116
@@ -21,15 +10,35 @@ albums:
       # - src: /assets/images/travels/aboard/Kyoto/2.jpg
       # - src: /assets/images/travels/aboard/Kyoto/3.jpg
 
-  - title: "Shanghai"
+  - title: "JiNan"
     date: "2027.2"
-    lat: 31.2304
-    lng: 121.4737
+    lat: 36.6758
+    lng: 116.9972
     description: ""
     images: []
-      # - src: /assets/images/travels/Shanghai/1.jpg
-      # - src: /assets/images/travels/Shanghai/2.jpg
-      # - src: /assets/images/travels/Shanghai/3.jpg
+      # - src: /assets/images/travels/JiNan/1.jpg
+      # - src: /assets/images/travels/JiNan/2.jpg
+      # - src: /assets/images/travels/JiNan/3.jpg
+
+  - title: "ChangBaiShan"
+    date: "2027.2"
+    lat: 29.3703
+    lng: 110.4923
+    description: ""
+    images: []
+      # - src: /assets/images/travels/ChangBaiShan/1.jpg
+      # - src: /assets/images/travels/ChangBaiShan/2.jpg
+      # - src: /assets/images/travels/ChangBaiShan/3.jpg
+
+  - title: "ChangSha"
+    date: "2027.1"
+    lat: 28.1128
+    lng: 112.9822
+    description: ""
+    images: []
+      # - src: /assets/images/travels/ChangSha/1.jpg
+      # - src: /assets/images/travels/ChangSha/2.jpg
+      # - src: /assets/images/travels/ChangSha/3.jpg
 
   - title: "Zhangjiajie"
     date: "2027.1"
