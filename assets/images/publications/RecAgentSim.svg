@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="RecAgentSim system overview">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <rect x="16" y="16" width="608" height="328" rx="14" fill="#f7f8fa" stroke="#cfd4dc"/>
+
+  <text x="36" y="48" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#243044">RecAgentSim</text>
+  <text x="172" y="48" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#5b6777">Hardware-calibrated serving simulator</text>
+
+  <rect x="36" y="72" width="180" height="92" rx="10" fill="#ffffff" stroke="#9aa7b8"/>
+  <text x="50" y="98" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#243044">Input</text>
+  <text x="50" y="122" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">trace / DAG / fleet</text>
+  <text x="50" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">GPU / CPU / DRAM</text>
+
+  <rect x="236" y="72" width="168" height="92" rx="10" fill="#ffffff" stroke="#4d7cc3"/>
+  <text x="250" y="98" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2b5ea8">DES Engine</text>
+  <text x="250" y="122" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">event-driven serving</text>
+  <text x="250" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">queueing + batching</text>
+
+  <rect x="424" y="72" width="180" height="92" rx="10" fill="#ffffff" stroke="#4a9a68"/>
+  <text x="438" y="98" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#2d7a4b">Capacity Plan</text>
+  <text x="438" y="122" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">QPS / P99 / TTFT</text>
+  <text x="438" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">GPU &amp; CPU sizing</text>
+
+  <path d="M216 118 H236" stroke="#5b6777" stroke-width="2" marker-end="url(#arrow2)"/>
+  <path d="M404 118 H424" stroke="#5b6777" stroke-width="2" marker-end="url(#arrow2)"/>
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6777"/>
+    </marker>
+  </defs>
+
+  <rect x="36" y="184" width="568" height="136" rx="10" fill="#ffffff" stroke="#9aa7b8"/>
+  <text x="52" y="212" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#243044">Agentic heterogeneous pipeline</text>
+
+  <rect x="52" y="228" width="92" height="36" rx="8" fill="#e8f1ff" stroke="#4d7cc3"/>
+  <text x="98" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2b5ea8">ANN</text>
+  <rect x="162" y="228" width="92" height="36" rx="8" fill="#fff1e4" stroke="#d08943"/>
+  <text x="208" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#b25d12">Feature</text>
+  <rect x="272" y="228" width="92" height="36" rx="8" fill="#e9f7ee" stroke="#4a9a68"/>
+  <text x="318" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#2d7a4b">DLRM</text>
+  <rect x="382" y="228" width="92" height="36" rx="8" fill="#f3e9fb" stroke="#8b63b5"/>
+  <text x="428" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6b4194">GR</text>
+  <rect x="492" y="228" width="92" height="36" rx="8" fill="#eef3f8" stroke="#9aa7b8"/>
+  <text x="538" y="251" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#445060">LLM</text>
+
+  <text x="52" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#445060">Calibrated on measured GPU profiles (V100S / RTX 4090) for pre-deployment prediction.</text>
+</svg>
